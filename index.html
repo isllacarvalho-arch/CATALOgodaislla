@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Catálogo Profissional</title>
+
+  <!-- Fonte moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <!-- Marca d'água -->
+    
+
+    <!-- Cabeçalho -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">MP</div>
+        <div class="brand-text">
+          <h1>Market Pro</h1>
+          <p class="tag">Catálogo profissional </p>
+        </div>
+      </div>
+
+      <div class="search-wrapper">
+        <input id="search" type="search" placeholder="Buscar produtos por nome..." autocomplete="off" />
+      </div>
+    </header>
+
+    <!-- Controles -->
+    <section class="controls">
+      <div class="left">
+        <span class="small">Ordenar:</span>
+        <button id="sortName" class="btn outline">Nome A→Z</button>
+        <button id="sortNameDesc" class="btn outline">Nome Z→A</button>
+        <button id="sortPrice" class="btn">Preço ↑</button>
+        <button id="sortPriceDesc" class="btn">Preço ↓</button>
+      </div>
+
+      <div class="right">
+        <span class="small">Exibição:</span>
+        <button id="gridView" class="btn ghost active">Grid</button>
+        <button id="listView" class="btn ghost">Lista</button>
+      </div>
+    </section>
+
+    <!-- Área de produtos -->
+    <main id="productList" class="product-grid" aria-live="polite"></main>
+
+    <footer class="footer">
+      <small>Atividade: algoritmos de ordenação (Bubble Sort) e busca linear — projeto de estudo</small>
+    </footer>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
